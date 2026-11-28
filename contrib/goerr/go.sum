@@ -1,2 +1,4 @@
+github.com/ubgo/errx v0.1.0 h1:PTGhTeDC9soq+xvprvPnBcT6XXRdVBLy9u933OaNM9k=
+github.com/ubgo/errx v0.1.0/go.mod h1:bNo1o1bfkz6puAITtEQrkt14UqQT1PFCz4m9w+kGvxo=
 github.com/ubgo/goerr v0.1.0 h1:qho95Ydi5A4rHyLTOJdtU8EdzRy1crQQgzEkspD4h2k=
 github.com/ubgo/goerr v0.1.0/go.mod h1:1kXnDggNQDRa/kFT/DYCTrSSY+HE3dI1ug7vojcr1EI=
