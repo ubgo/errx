@@ -2,7 +2,7 @@ module github.com/ubgo/errx/contrib/otel
 
 go 1.25.0
 
-require github.com/ubgo/errx v0.0.0
+require github.com/ubgo/errx v0.1.0
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
@@ -16,5 +16,3 @@ require (
 	go.opentelemetry.io/otel/trace v1.43.0
 	golang.org/x/sys v0.42.0 // indirect
 )
-
-replace github.com/ubgo/errx => ../..
